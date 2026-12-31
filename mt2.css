@@ -1,0 +1,19 @@
+body { font-family: Arial; background: aliceblue; }
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border: 2px solid blue;
+}
+h1 { background: navy; color: white; padding: 15px; }
+table { width: 90%; margin: 20px auto; border-collapse: collapse; }
+th { background: rgb(70, 130, 180); color: white; }
+th, td {
+    padding: 10px;
+    border: 1px solid gray;
+    text-align: left;
+    font-size: 14px;
+}
+td { background: aliceblue; }
+td:first-child { font-weight: bold; }
